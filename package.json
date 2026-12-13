@@ -9,23 +9,26 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "15.3.8",
+    "next": "15.5.29",
     "papaparse": "^5.5.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "xlsx": "^0.18.5"
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
-    "@tailwindcss/postcss": "^4",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^20",
     "@types/papaparse": "^5.3.16",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/xlsx": "^0.0.35",
     "eslint": "^9",
-    "eslint-config-next": "15.3.4",
-    "tailwindcss": "^4",
+    "eslint-config-next": "15.5.29",
+    "tailwindcss": "^4.3.5",
     "typescript": "^5"
+  },
+  "overrides": {
+    "postcss": "^8.5.35"
   }
 }
